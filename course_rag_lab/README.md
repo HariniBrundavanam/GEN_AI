@@ -1,4 +1,4 @@
-# Course Material RAG Lab
+
 
 In this project, I built a simple Retrieval-Augmented Generation (RAG) system using course materials. I experimented with different retrieval techniques, stored document chunks in MongoDB, created vector indexes using ChromaDB, and developed a question-answering API using FastAPI.
 
